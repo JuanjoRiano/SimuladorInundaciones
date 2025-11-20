@@ -1,12 +1,12 @@
-# 🌊 Sistema de Gestión y Predicción de Riesgo por Inundaciones Urbanas
+# Sistema de Gestión y Predicción de Riesgo por Inundaciones Urbanas
 
 Sistema integral para evaluación, predicción y gestión de riesgo de inundaciones urbanas mediante técnicas de ciencia computacional. Proyecto desarrollado para el curso de Ciencia Computacional Intermedia.
 
-## 📋 Descripción
+##  Descripción
 
 Este proyecto implementa un sistema automatizado que combina análisis estadístico, machine learning probabilístico y simulación estocástica para la gestión de riesgo por inundaciones en áreas urbanas. El sistema alcanza una precisión del 87% en la clasificación de riesgo y proporciona protocolos de respuesta automatizados.
 
-## 🎯 Características Principales
+##  Características Principales
 
 - **Clasificador Bayesiano**: Predicción probabilística de riesgo de inundación
 - **Simulación Monte Carlo**: Cuantificación de incertidumbre con 10,000 escenarios por zona
@@ -14,7 +14,7 @@ Este proyecto implementa un sistema automatizado que combina análisis estadíst
 - **Análisis de Zonas Prioritarias**: Identificación de áreas de alto riesgo
 - **Visualizaciones Interactivas**: Gráficos detallados de riesgo y evolución temporal
 
-## 📊 Metodología
+##  Metodología
 
 ### Componentes del Sistema
 
@@ -39,7 +39,7 @@ Este proyecto implementa un sistema automatizado que combina análisis estadíst
    - Transiciones basadas en probabilidad de riesgo
    - Acciones específicas por estado
 
-## 🚀 Instalación y Uso
+##  Instalación y Uso
 
 ### Requisitos
 
@@ -52,11 +52,11 @@ install.packages(c("ggplot2", "dplyr", "tidyr", "gridExtra"))
 
 ```r
 # Clonar el repositorio
-git clone https://github.com/tu-usuario/sistema-inundaciones.git
+git clone https://github.com/JuanjoRiano/SimuladorInundaciones.git
 cd sistema-inundaciones
 
-# Ejecutar análisis completo
-source("inundaciones.R")
+# Ejecutar análisis completo (Debian)
+Rscript inundaciones.R
 ```
 
 El script genera automáticamente:
@@ -64,7 +64,7 @@ El script genera automáticamente:
 - Visualizaciones en `figures/`
 - Resultados y modelos en `results/`
 
-## 📁 Estructura del Proyecto
+##  Estructura del Proyecto
 
 ```
 proyecto-inundaciones/
@@ -85,7 +85,7 @@ proyecto-inundaciones/
     └── recomendaciones.csv
 ```
 
-## 📈 Resultados Principales
+## Resultados Principales
 
 ### Métricas del Clasificador
 
@@ -111,7 +111,7 @@ proyecto-inundaciones/
 | Alerta | 25-50% | Activación de centros, preparación de evacuación |
 | Evacuación | ≥ 50% | Evacuación inmediata, cierre de vías |
 
-## 🔬 Modelo Matemático
+## Modelo Matemático
 
 ### Nivel de Agua
 
@@ -137,7 +137,7 @@ Donde:
 - `I`: Evento de inundación
 - `X = {L, θ, M}`: Vector de características (lluvia, pendiente, impermeabilización)
 
-## 📊 Visualizaciones
+## Visualizaciones
 
 El sistema genera múltiples visualizaciones:
 
@@ -148,37 +148,18 @@ El sistema genera múltiples visualizaciones:
 5. **Protocolo de Alerta**: Estados por zona con código de colores
 6. **Evolución Temporal**: Línea temporal del protocolo
 
-## 🎓 Aplicaciones
+##  Aplicaciones
 
 - **Gestión Municipal**: Planificación urbana y gestión de emergencias
 - **Sistemas de Alerta Temprana**: Automatización de protocolos de respuesta
 - **Análisis de Inversión**: Priorización de obras de infraestructura
 - **Investigación**: Modelado de riesgo hidrometereológico
 
-## 📝 Documentación Adicional
+## Documentación Adicional
 
 Para información detallada sobre la metodología, resultados y análisis, consultar:
 - `Informe_Inundaciones.pdf`: Informe técnico completo con fundamentación matemática
 - Código fuente comentado en `inundaciones.R`
-
-## 🔮 Trabajo Futuro
-
-- [ ] Incorporación de datos meteorológicos en tiempo real
-- [ ] Modelos de predicción con horizonte temporal variable
-- [ ] Integración con sensores IoT
-- [ ] Machine Learning para mejora continua del clasificador
-- [ ] Interfaz web para monitoreo en tiempo real
-- [ ] API REST para integración con sistemas municipales
-
-## 👥 Autor
-
-**Proyecto Final Integrador**  
-Ciencia Computacional Intermedia  
-Noviembre 2025
-
-## 📄 Licencia
-
-Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 
 ---
 
