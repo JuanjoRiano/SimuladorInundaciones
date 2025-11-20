@@ -53,7 +53,7 @@ install.packages(c("ggplot2", "dplyr", "tidyr", "gridExtra"))
 ```r
 # Clonar el repositorio
 git clone https://github.com/JuanjoRiano/SimuladorInundaciones.git
-cd sistema-inundaciones
+cd simuladorinundaciones/
 
 # Ejecutar análisis completo (Debian)
 Rscript inundaciones.R
